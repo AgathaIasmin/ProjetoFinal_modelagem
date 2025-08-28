@@ -1,0 +1,72 @@
+# Modelagem-Final
+
+Este é um projeto de back-end com foco em modelagem de dados, desenvolvido para simular e gerar dados realistas para um sistema de e-commerce. A principal função é automatizar o preenchimento de um banco de dados, o que acelera o desenvolvimento e o processo de testes.
+
+O sistema opera de maneira simples e eficiente: primeiro, ele limpa o banco de dados e, em seguida, busca dados de usuários e produtos de uma API externa (DummyJSON). A partir desses dados, ele simula transações aleatórias, criando um histórico de compras. Para cada transação, o script preenche automaticamente informações como preço final (calculando o desconto), a forma de pagamento e o status do pedido, que não estão disponíveis na API original. O resultado é um banco de dados robusto e pronto para ser integrado a qualquer front-end.
+
+---
+
+### Tecnologias Principais
+
+O projeto foi construído sobre uma base de tecnologias modernas e eficientes:
+
+* **Node.js**: O ambiente de execução JavaScript que sustenta o servidor.
+* **Express**: Um framework web minimalista e flexível usado para criar a API.
+* **Sequelize**: Um poderoso ORM para Node.js, responsável pela comunicação com o banco de dados.
+* **MySQL**: O sistema de banco de dados relacional onde todos os dados são armazenados.
+* **CORS**: Uma ferramenta para permitir requisições de diferentes origens, fundamental para a integração com um front-end.
+* **Moment.js**: Uma biblioteca para gerenciar e formatar datas de forma precisa.
+* **dotenv**: Utilizada para carregar as configurações de ambiente, mantendo credenciais seguras.
+* **API DummyJSON**: Atua como a fonte de dados simulados de usuários e produtos.
+
+---
+### **Funcionalidades**
+
+As funcionalidades do seu sistema descrevem as ações principais que ele executa:
+
+- **Automação de Banco de Dados**: Ele limpa, cria e popula as tabelas do banco de dados (`usuarios`, `produtos` e `compras`) de forma totalmente automática.
+- **Importação de Dados**: O sistema busca dados de usuários e produtos de uma API externa para preencher as tabelas, agilizando o processo.
+- **Geração de Compras**: Ele simula um histórico de transações, combinando de forma aleatória usuários e produtos para criar um conjunto de dados realistas.
+- **Cálculos e Atribuições**: O script calcula o preço final de cada compra e preenche automaticamente informações como a forma de pagamento e o status do pedido, que não vêm da fonte de dados original.
+
+---
+
+### **Endpoints da API**
+
+Os endpoints são os pontos de acesso do seu sistema, que permitem interagir com as funcionalidades acima por meio de requisições HTTP:
+
+- `GET /api/usuarios` - Lista todos os usuários.
+- `POST /api/login` - Realiza o login.
+- `PUT /api/usuario/:id` - Atualiza os dados de um usuário específico.
+- `GET /api/produtos` - Lista todos os produtos.
+- `GET /api/produtos/:id` - Retorna os detalhes de um produto específico.
+- `POST /api/produtos` - Adiciona um novo produto ao catálogo.
+- `PUT /api/produtos/:id` - Atualiza as informações de um produto existente.
+- `DELETE /api/produtos/:id` - Remove um produto do catálogo.
+- `GET /api/compras` - Exibe o histórico de todas as compras.
+- `GET /api/compras/:id` - Retorna os detalhes de uma compra específica.
+- `POST /api/compras` - Cria uma nova compra.
+- `GET /api/usuarios/:id/compras` - Retorna o histórico de compras de um usuário específico.
+
+---
+
+### Instalação
+
+Siga os passos abaixo para colocar o projeto em execução em sua máquina:
+
+```bash
+# Clone o repositório
+git clone [https://github.com/seuusuario/seuprojeto.git]
+
+# Acesse o diretório do projeto
+cd TRABALHO-MODELAGEM-FINAL
+
+# Instale todas as dependências do back-end
+cd BackEnd
+npm install
+
+# Inicie o processo de sincronização do banco de dados
+node sync.js
+
+# Dê a partida no servidor back-end
+node index.js

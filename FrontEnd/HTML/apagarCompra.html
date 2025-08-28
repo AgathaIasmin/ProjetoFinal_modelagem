@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Apagar Compra</title>
+    <link rel="stylesheet" href="../CSS/style.css">
+    <script src="../JS/apagarCompra.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="../../index.html">Home</a>
+            <a href="./cadastrarCompra.html">Cadastrar Compras</a>
+            <a href="./listarCompra.html">Listar Compras</a>
+            <a href="./atualizarCompra.html">Atualizar Compras</a>
+            <a href="./apagarCompra.html">Apagar Compras</a>
+            <a href="./consultarCompra.html">Consultar Compras</a>
+        </nav>
+    </header>
+    <div class="container">
+        <h2>Apagar Compra</h2>
+
+        <div style="margin-bottom: 16px;">
+            <label>ID da Compra: <input type="number" id="buscarIdCompra" min="1" placeholder="digite o ID"></label>
+            <button type="button" id="btnBuscarCompra">Buscar</button>
+        </div>
+
+        <div id="dadosCompra"></div>
+
+        <button type="button" id="btnApagarCompra" style="display:none; background:#c00; color:#fff;">Apagar Compra</button>
+        <div id="mensagem"></div>
+    </div>
+</body>
+</html>

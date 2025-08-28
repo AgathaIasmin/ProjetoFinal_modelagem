@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Sistema de Compras</title>
+  <link rel="shortcut icon" href="./front/" type="image/x-icon">
+  <link rel="stylesheet" href="./FrontEnd/CSS/style.css">
+  <script type="module" src="./FrontEnd/JS/main.js" defer></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="shortcut icon" href="./front/Assets/Img/madeleine_favicon.png" type="image/png">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Sistema de Compras</h1>
+      <nav>
+        <a href="index.html" id="navDashboard" class="active">Home</a>
+        <a href="./FrontEnd/HTML/usuario.html" id="navUsuarios">Usuários</a>
+        <a href="./FrontEnd/HTML/produto.html" id="navProdutos">Produtos</a>
+        <a href="./FrontEnd/HTML/compra.html" id="navCompras">Compras</a>
+      </nav>
+    </header>
+    <main>
+      <section id="secDashboard">
+        <div class="card">
+          <h2>Bem-vindo ao Sistema de Compras</h2>
+          <p>Gerencie usuários, produtos, compras, visualize relatórios e gráficos de forma moderna e intuitiva.</p>
+        </div>
+      </section>
+      <section id="secUsuarios" style="display:none;">
+        <div class="card">
+          <h2>Usuários</h2>
+          <div id="usuarioFormContainer"></div>
+          <div id="usuarioListContainer"></div>
+        </div>
+      </section>
+      <section id="secProdutos" style="display:none;">
+        <div class="card">
+          <h2>Produtos</h2>
+          <div id="produtoFormContainer"></div>
+          <div id="produtoListContainer"></div>
+        </div>
+      </section>
+      <section id="secCompras" style="display:none;">
+        <div class="card">
+          <h2>Compras</h2>
+          <div id="compraFormContainer"></div>
+          <div id="compraListContainer"></div>
+        </div>
+      </section>
+      <section id="secRelatorios" style="display:none;">
+        <div class="card">
+          <h2>Relatórios Gerenciais</h2>
+          <div id="relatorioBtns">
+            <button data-rel="usuarios">Usuários</button>
+            <button data-rel="produtos">Produtos</button>
+            <button data-rel="compras">Compras</button>
+            <button data-rel="estoqueCritico">Estoque Crítico</button>
+            <button data-rel="consolidado">Consolidado</button>
+          </div>
+          <div id="relatorioContainer"></div>
+        </div>
+      </section>
+      <section id="secGraficos">
+        <div class="card">
+          <h2>Gráficos</h2>
+          <div class="chart-container">
+            <h3>Produto x Estoque</h3>
+            <label>ID Inicial: <input type="number" id="graficoProdutoEstoqueIdIni" min="1"></label>
+            <label>ID Final: <input type="number" id="graficoProdutoEstoqueIdFim" min="1"></label>
+            <button id="btnFiltrarGraficoProdutoEstoque">Filtrar</button>
+            <canvas id="graficoProdutoEstoque" width="600" height="300"></canvas>
+          </div>
+          <div class="chart-container">
+            <h3>Usuário x Idade</h3>
+            <label>ID Inicial: <input type="number" id="graficoUsuarioIdadeIdIni" min="1"></label>
+            <label>ID Final: <input type="number" id="graficoUsuarioIdadeIdFim" min="1"></label>
+            <button id="btnFiltrarGraficoUsuarioIdade">Filtrar</button>
+            <canvas id="graficoUsuarioIdade" width="600" height="300"></canvas>
+          </div>
+        </div>
+      </section>
+      <div class="feedback" id="feedback"></div>
+    </main>
+  </div>
+</body>
+</html>
