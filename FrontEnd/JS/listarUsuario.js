@@ -30,8 +30,8 @@ document.addEventListener('DOMContentLoaded', () => {
             <td>${usuario.state}</td>
             <td>${usuario.birthDate}</td>
             <td>
-                <button onclick="window.location.href='../Atualizar/atualizarUsuario.html?id=${usuario.id}'">Editar</button>
-                <button onclick="window.location.href='../Apagar/apagarUsuario.html?id=${usuario.id}'">Apagar</button>
+                <button onclick="window.location.href='./atualizarUsuario.html?id=${usuario.id}'">Editar</button>
+                <button onclick="window.location.href='./apagarUsuario.html?id=${usuario.id}'">Apagar</button>
             </td>
           `
         })

@@ -29,8 +29,8 @@ document.addEventListener('DOMContentLoaded', () => {
                         <td>${compra.formaPagamento}</td>
                         <td>${compra.status}</td>
                         <td>
-                            <button onclick="window.location.href='../Atualizar/atualizarCompra.html?id=${compra.idCompra}'">Editar</button>
-                            <button onclick="window.location.href='../Apagar/apagarCompra.html?id=${compra.idCompra}'">Apagar</button>
+                            <button onclick="window.location.href='./atualizarCompra.html?id=${compra.idCompra}'">Editar</button>
+                            <button onclick="window.location.href='./apagarCompra.html?id=${compra.idCompra}'">Apagar</button>
                         </td>
                     ` 
                 }) 

@@ -29,8 +29,8 @@ document.addEventListener('DOMContentLoaded', () => {
             <td>${produto.brand}</td>
             <td>${produto.thumbnail}</td>
             <td>
-                <button onclick="window.location.href='../Atualizar/atualizarProduto.html?id=${produto.id}'">Editar</button>
-                <button onclick="window.location.href='../Apagar/apagarProduto.html?id=${produto.id}'">Apagar</button>
+                <button onclick="window.location.href='./atualizarProduto.html?id=${produto.id}'">Editar</button>
+                <button onclick="window.location.href='./apagarProduto.html?id=${produto.id}'">Apagar</button>
             </td>
           `
         })
